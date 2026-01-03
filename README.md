@@ -28,8 +28,8 @@ the following arguments:
 
 * max\_packet: maximum packet length. Default: 127.
 
-* frame\_start: frame start byte. The default is 0x85. `None` skips
-  framing entirely.
+* frame\_start: frame start byte. The default is 0xFA.
+  `None` skips framing entirely.
 
 #### CRC
 
@@ -68,7 +68,7 @@ returned until `max_idle` milliseconds have passed since the last call to
 
 Define `SP_FRAME_START` to a byte that shall introduce a new packet.
 Until that byte is seen, any other data will be ignored.
-The default value is 0x85 (contains some alternating bits, is not a valid
+The default value is 0xFA (contains some alternating bits, is not a valid
 ASCII or UTF-8 character). If `SP_FRAME_START` is defined to `-1`, any
 character may start a message.
 

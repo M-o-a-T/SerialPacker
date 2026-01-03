@@ -20,7 +20,7 @@
 #endif
 
 #ifndef SP_FRAME_START
-#define SP_FRAME_START 0x85
+#define SP_FRAME_START 0xFA
 #endif
 
 #if SP_MAX_PACKET>255

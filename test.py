@@ -1,6 +1,7 @@
 """
 Rudimentary serialpacker test
 """
+
 from __future__ import annotations
 
 import sys
@@ -27,7 +28,7 @@ def test():
         if x is None:
             raise RuntimeError("returned None %d" % (j,))
         if x != hello:
-            raise RuntimeError(f"returned {x !r} instead of {hello !r}")
+            raise RuntimeError(f"returned {x!r} instead of {hello!r}")
 
 
 if __name__ == "__main__":
