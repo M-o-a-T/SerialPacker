@@ -13,7 +13,7 @@ streaming; this Python implementation does not.
 
 from __future__ import annotations
 
-__all__ = ["FRAME_START", "SerialPacker", "CRC16"]
+__all__ = ["CRC16", "FRAME_START", "SerialPacker"]
 
 try:
     import utime as time
