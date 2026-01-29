@@ -82,9 +82,7 @@ name = "serialpacker"
 authors = [{email = "matthias@urlichs.de",name = "Matthias Urlichs"}]
 description = "REPLACE ME"
 readme = "README.md"
-
-[project.license]
-file = "LICENSE.txt"
+license = "GPLv3"
 
 [project.urls]
 homepage = "https://m-o-a-t.org"
