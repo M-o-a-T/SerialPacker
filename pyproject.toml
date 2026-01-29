@@ -66,12 +66,19 @@ disable = "wrong-import-order,use-dict-literal,unspecified-encoding,ungrouped-im
 
 [tool.moat]
 [project]
-classifiers = ["Development Status :: 4 - Beta","License :: OSI Approved","Framework :: AnyIO","Framework :: Trio","Framework :: AsyncIO","Programming Language :: Python :: 3","Intended Audience :: Developers"]
-dependencies = ["anyio ~= 3.0"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: AnyIO",
+    "Framework :: Trio",
+    "Framework :: AsyncIO",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+]
+dependencies = ["anyio ~= 4.0"]
 dynamic = ["version"]
 keywords = ["MoaT","serial packer"]
 requires-python = ">=3.8"
-name = "moat-micro-lib-serialpacker"
+name = "serialpacker"
 authors = [{email = "matthias@urlichs.de",name = "Matthias Urlichs"}]
 description = "REPLACE ME"
 readme = "README.md"
