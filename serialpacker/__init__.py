@@ -69,10 +69,10 @@ class CRC16:
         0xF0AE,
     )
 
-    def __init__(self):
+    def __init__(self) -> None:
         self.crc = 0
 
-    def feed(self, byte):
+    def feed(self, byte) -> None:
         """add a byte to the CRC"""
         crc = self.crc
         crc = self.table[((byte >> 4) ^ crc) & 0xF] ^ (crc >> 4)
@@ -107,7 +107,7 @@ class SerialPacker:
         frame_start=FRAME_START,
         crc=CRC16,
         mark=None,
-    ):
+    ) -> None:
         self.max_packet = max_packet
         self.max_idle = max_idle
         self.frame_start = frame_start
@@ -116,7 +116,7 @@ class SerialPacker:
         self._crc = crc
         self.reset()
 
-    def reset(self):
+    def reset(self) -> None:
         """Reset the packet receiver."""
         self.crc = self._crc()
         self.last = ticks_ms()
@@ -125,7 +125,7 @@ class SerialPacker:
         self.pos = 0
         # intentionally does not clear nbuf
 
-    def is_idle(self):
+    def is_idle(self) -> bool:
         """
         Test whether we're currently receiving a frame.
         """
@@ -138,7 +138,7 @@ class SerialPacker:
         self.reset()
         return True
 
-    def wakeup(self):
+    def wakeup(self) -> None:
         """
         Utility method to start a frame without a start byte. Useful if the
         first byte is used as a wake-from-sleep signal.
